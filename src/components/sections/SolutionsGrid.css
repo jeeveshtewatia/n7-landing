@@ -1,0 +1,145 @@
+.solutions {
+  position: relative;
+  background: #000;
+  padding: 47px 80px 45px;
+  overflow: hidden;
+}
+
+.solutions__glow {
+  position: absolute;
+  width: 557px;
+  height: 557px;
+  top: 448px;
+  left: 969px;
+  border-radius: 50%;
+  background: linear-gradient(103.43deg, rgba(0, 180, 253, 0.1), rgba(0, 58, 206, 0.1));
+  filter: blur(200px);
+  pointer-events: none;
+}
+
+.solutions__container {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: flex;
+  gap: 217px;
+  position: relative;
+  z-index: 1;
+}
+
+.solutions__intro {
+  flex: 0 0 433px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.solutions__title {
+  font-size: 37px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height: 120%;
+  color: #fff;
+}
+
+.solutions__grid {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 52px 76px;
+}
+
+/* Solution card */
+.solution-card {
+  width: calc(50% - 38px);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.solution-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.solution-card__icon {
+  width: 40px;
+  height: 40px;
+}
+
+.solution-card__tag {
+  font-size: 11px;
+  font-weight: 600;
+  color: #2490bb;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.solution-card__title {
+  font-size: 22px;
+  font-weight: 500;
+  color: #fff;
+  line-height: 130%;
+}
+
+.solution-card__desc {
+  font-size: 14px;
+  line-height: 150%;
+  color: rgba(233, 244, 249, 0.6);
+}
+
+.solution-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #2490bb;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  transition: color 0.2s;
+}
+
+.solution-card__link:hover {
+  color: #00b4fd;
+}
+
+.solution-card__arrow {
+  width: 14px;
+  height: 14px;
+}
+
+@media (max-width: 1125px) {
+  .solutions__container {
+    flex-direction: column;
+    gap: 60px;
+  }
+
+  .solutions__intro {
+    flex: none;
+    max-width: 433px;
+  }
+
+  .solution-card {
+    width: calc(50% - 38px);
+  }
+}
+
+@media (max-width: 640px) {
+  .solutions {
+    padding: 40px 20px;
+  }
+
+  .solutions__title {
+    font-size: 28px;
+  }
+
+  .solution-card {
+    width: 100%;
+  }
+
+  .solutions__grid {
+    gap: 40px;
+  }
+}

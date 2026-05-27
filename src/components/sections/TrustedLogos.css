@@ -1,0 +1,47 @@
+.trusted {
+  background: #000;
+  padding: 0 80px 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.trusted__label {
+  font-size: 16px;
+  font-weight: 500;
+  text-transform: capitalize;
+  opacity: 0.7;
+}
+
+.trusted__logos {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  opacity: 0.9;
+}
+
+.trusted__item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.trusted__icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.trusted__name {
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  color: #586e84;
+  font-weight: 700;
+}
+
+@media (max-width: 640px) {
+  .trusted {
+    padding: 0 20px 40px;
+  }
+}

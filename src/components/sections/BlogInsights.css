@@ -1,0 +1,185 @@
+.insights {
+  position: relative;
+  background: #000;
+  padding: 80px 80px 65px;
+  overflow: hidden;
+}
+
+.insights__glow {
+  position: absolute;
+  width: 557px;
+  height: 557px;
+  top: 160px;
+  left: 58px;
+  border-radius: 50%;
+  background: linear-gradient(103.43deg, rgba(0, 180, 253, 0.1), rgba(0, 58, 206, 0.1));
+  filter: blur(200px);
+  pointer-events: none;
+}
+
+.insights__container {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  position: relative;
+  z-index: 1;
+}
+
+.insights__header {
+  flex: 0 0 463px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.insights__title {
+  font-size: 37px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height: 120%;
+  color: #fff;
+}
+
+.insights__grid {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.insights__main {
+  width: 100%;
+}
+
+.insights__sub {
+  display: flex;
+  gap: 29px;
+}
+
+/* Article Card */
+.article-card {
+  background: var(--color-bg-card);
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  font-family: var(--font-archivo);
+}
+
+.article-card--large {
+  padding: 26px 24px;
+  align-items: flex-end;
+  gap: 33px;
+  min-width: 670px;
+}
+
+.article-card--small {
+  flex-direction: column;
+  width: 320px;
+  padding: 38px 16px 32px;
+  gap: 60px;
+}
+
+.article-card__visual {
+  background: var(--color-bg-card-inner);
+  border-radius: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.article-card--large .article-card__visual {
+  flex: 1;
+  min-width: 295px;
+  padding: 24px 18px;
+}
+
+.article-card--small .article-card__visual {
+  display: none; /* In the small cards in the Figma, the image isn't shown */
+}
+
+.article-card__pattern {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px 63px;
+}
+
+.article-card__pattern img {
+  width: 97px;
+  height: 97px;
+}
+
+.article-card__content {
+  display: flex;
+  flex-direction: column;
+  gap: 52px;
+}
+
+.article-card--small .article-card__content {
+  gap: 60px;
+}
+
+.article-card__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.article-card__category {
+  font-family: "Chivo Mono", monospace;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: var(--color-accent-teal);
+  opacity: 0.8;
+}
+
+.article-card__title {
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 120%;
+  color: #fff;
+}
+
+.article-card__author-info {
+  display: flex;
+  gap: 14px;
+  font-size: 14px;
+  color: #64a8c4;
+}
+
+@media (max-width: 1350px) {
+  .insights__container {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 800px) {
+  .insights__sub {
+    flex-direction: column;
+  }
+  
+  .article-card--small {
+    width: 100%;
+  }
+
+  .article-card--large {
+    flex-direction: column;
+    min-width: 100%;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 640px) {
+  .insights {
+    padding: 40px 20px;
+  }
+
+  .insights__title {
+    font-size: 28px;
+  }
+
+  .article-card__pattern img {
+    width: 60px;
+    height: 60px;
+  }
+}

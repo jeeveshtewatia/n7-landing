@@ -1,0 +1,143 @@
+.footer {
+  position: relative;
+  background: #000;
+  padding: 130px 80px 32px;
+  overflow: hidden;
+}
+
+.footer__glow {
+  position: absolute;
+  width: 1440px;
+  height: 557px;
+  top: 547px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: linear-gradient(103.43deg, rgba(0, 180, 253, 0.05), rgba(0, 58, 206, 0.05));
+  filter: blur(200px);
+  pointer-events: none;
+}
+
+.footer__container {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: flex;
+  gap: 50px;
+  position: relative;
+  z-index: 1;
+}
+
+.footer__logo-col {
+  flex: 0 0 auto;
+}
+
+.footer__logo {
+  font-size: 200px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  margin: -40px 0 0 -10px;
+}
+
+.footer__links-grid {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  gap: 34px;
+}
+
+.footer__col {
+  display: flex;
+  flex-direction: column;
+  gap: 107px;
+}
+
+.footer__office h3,
+.footer__nav h3 {
+  font-size: 16px;
+  font-weight: 500;
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.footer__office p {
+  font-size: 16px;
+  line-height: 130%;
+  opacity: 0.7;
+  max-width: 268px;
+}
+
+.footer__nav ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer__nav a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 16px;
+  color: rgba(233, 244, 249, 0.7);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer__nav a:hover {
+  color: #00b4fd;
+}
+
+.footer__nav a img {
+  width: 14px;
+  height: 14px;
+}
+
+.footer__copyright {
+  max-width: 1300px;
+  margin: 120px auto 0;
+  text-align: right;
+  font-size: 14px;
+  color: rgba(233, 244, 249, 0.3);
+  line-height: 130%;
+}
+
+.footer__copyright p {
+  max-width: 780px;
+  margin-left: auto;
+}
+
+@media (max-width: 1125px) {
+  .footer__container {
+    flex-direction: column;
+    gap: 60px;
+  }
+  
+  .footer__links-grid {
+    flex-wrap: wrap;
+    row-gap: 60px;
+  }
+}
+
+@media (max-width: 640px) {
+  .footer {
+    padding: 80px 20px 32px;
+  }
+
+  .footer__logo {
+    font-size: 120px;
+  }
+  
+  .footer__links-grid {
+    flex-direction: column;
+  }
+
+  .footer__col {
+    gap: 60px;
+  }
+
+  .footer__copyright {
+    text-align: left;
+    margin-top: 80px;
+  }
+}

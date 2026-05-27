@@ -1,0 +1,51 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 51px;
+  border-radius: 10px;
+  font-family: "Chivo Mono", "Archivo", monospace;
+  font-size: 15px;
+  line-height: 130%;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  border: none;
+  transition: opacity 0.2s ease, transform 0.15s ease;
+  white-space: nowrap;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn--primary {
+  background: linear-gradient(106.53deg, #00b4fd, #003ace);
+  color: #fff;
+}
+
+.btn--outline {
+  background: transparent;
+  border: 1px solid #e9f4f9;
+  color: #e9f4f9;
+}
+
+.btn--outline:hover {
+  background: rgba(233, 244, 249, 0.06);
+}
+
+.btn--ghost {
+  background: transparent;
+  border: 1px solid rgba(233, 244, 249, 0.5);
+  color: rgba(233, 244, 249, 0.5);
+  font-size: 12px;
+}
+
+.btn--full {
+  width: 100%;
+}

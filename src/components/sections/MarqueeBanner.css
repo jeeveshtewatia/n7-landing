@@ -1,0 +1,39 @@
+.marquee-section {
+  background: #e9f4f9;
+  padding: 28px 0;
+  overflow: hidden;
+}
+
+.marquee__track {
+  width: 100%;
+  overflow: hidden;
+}
+
+.marquee__inner {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  animation: marquee-scroll 25s linear infinite;
+  width: max-content;
+}
+
+.marquee__text {
+  font-size: 47px;
+  font-weight: 600;
+  color: #000;
+  line-height: 120%;
+  white-space: nowrap;
+}
+
+.marquee__star {
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+}
+
+.marquee__wave {
+  width: 93px;
+  height: 66px;
+  object-fit: contain;
+  flex-shrink: 0;
+}

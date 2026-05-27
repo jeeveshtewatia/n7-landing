@@ -1,0 +1,117 @@
+.core-banking {
+  position: relative;
+  background: #000;
+  padding: 80px 80px;
+  overflow: hidden;
+}
+
+.core-banking__watermark {
+  position: absolute;
+  top: -3px;
+  left: -163px;
+  font-size: 573px;
+  font-weight: 500;
+  line-height: 120%;
+  color: transparent;
+  -webkit-text-stroke: 1.6px #02171f;
+  paint-order: stroke fill;
+  opacity: 0.5;
+  pointer-events: none;
+  user-select: none;
+}
+
+.core-banking__container {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-end;
+  gap: 240px;
+  position: relative;
+  z-index: 1;
+}
+
+.core-banking__content {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  max-width: 608px;
+}
+
+.core-banking__text {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.core-banking__title {
+  font-size: 53px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height: 120%;
+  color: #fff;
+}
+
+.core-banking__subtitle {
+  font-size: 16px;
+  line-height: 130%;
+  opacity: 0.8;
+  max-width: 327px;
+}
+
+.core-banking__learn-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #2490bb;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.core-banking__learn-more img {
+  width: 14px;
+  height: 14px;
+}
+
+.core-banking__visual {
+  flex: 1;
+}
+
+.core-banking__image {
+  width: 652px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 1125px) {
+  .core-banking__container {
+    flex-direction: column;
+    gap: 60px;
+  }
+
+  .core-banking__title {
+    font-size: 42px;
+  }
+
+  .core-banking__image {
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .core-banking {
+    padding: 50px 20px;
+  }
+
+  .core-banking__title {
+    font-size: 32px;
+  }
+
+  .core-banking__watermark {
+    font-size: 200px;
+    left: -60px;
+  }
+}
